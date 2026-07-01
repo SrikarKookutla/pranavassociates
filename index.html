@@ -1,295 +1,479 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Srinivas Kookutla Real Estate - Premium real estate consultancy in Nizamabad and Hyderabad, Telangana. 20+ years of experience in buying, selling, and renting properties.">
-    <meta name="keywords"
-        content="Srinivas Kookutla, Real Estate, Nizamabad, Hyderabad, Property, Buy, Sell, Rent, Investment">
-    <meta name="author" content="Srinivas Kookutla">
-
+    <title>Pranav Associates | Architect, Civil Engineers & Building Valuers in Nizamabad & Hyderabad</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Pranav Associates offers premium architectural design, turnkey modular interior fitouts, civil & structural engineering, and certified building valuations. Serving Hyderabad (Kompally) & Nizamabad.">
+    <meta name="keywords" content="Pranav Associates, Architect, Civil Engineer, Interior Designer, Building Valuer, Property Valuation, Kompally, Nizamabad, Structural Engineering, Blueprints">
+    <meta name="author" content="Pranav Associates">
+    
     <!-- Open Graph Tags for Social Media -->
-    <meta property="og:title" content="Srinivas Kookutla Real Estate">
-    <meta property="og:description"
-        content="Premium real estate consultancy with 20+ years of experience in buying, selling, and renting properties.">
+    <meta property="og:title" content="Pranav Associates | Architect, Civil Engineers & Valuers">
+    <meta property="og:description" content="Premium architectural design, structural engineering, custom interiors, and approved building valuation services in Kompally (Hyderabad) and Nizamabad.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://SrikarKookutla.github.io/srinivas/">
-    <meta property="og:image"
-        content="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://pranavassociates.in/">
+    <meta property="og:image" content="assets/pranav-portrait.png">
 
-    <title>Srinivas Kookutla | Real Estate Consultancy</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
+    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom CSS -->
+    
+    <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo" style="display: flex; align-items: center; justify-content: center;">
-                <img src="assets/srinivas-trademark-logo.png" alt="Logo Left"
-                    style="display:inline; width: 40px; height: 40px; border-radius: 50%; vertical-align: middle; margin-right: 10px;"
-                    onerror="this.src='https://ui-avatars.com/api/?name=SK&background=d4af37&color=fff&size=128'">
-                Srinivas<span>.RE</span>
-                <img src="assets/srinivas-trademark-logo.png" alt="Logo Right"
-                    style="display:inline; width: 40px; height: 40px; border-radius: 50%; vertical-align: middle; margin-left: 10px;"
-                    onerror="this.src='https://ui-avatars.com/api/?name=SK&background=d4af37&color=fff&size=128'">
+    <!-- Header & Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-wrapper" id="nav-logo">
+                <!-- Custom SVG Monogram Logo (House outline + P) -->
+                <svg viewBox="0 0 100 100" class="svg-logo" width="45" height="45">
+                    <path d="M 50,15 L 25,30 L 25,75 L 50,75" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M 50,15 L 75,30" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M 50,30 L 50,90" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M 50,42 L 67,42 C 73,42 75,44 75,50 L 75,57 C 75,63 73,65 67,65 L 50,65" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-brand">Pranav Associates</span>
+                    <span class="logo-tag">Engineers | Interiors | Valuers</span>
+                </div>
             </a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#properties">Properties</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#slider" class="nav-link">Blueprint Slider</a></li>
+                <li><a href="#estimator" class="nav-link">Valuation Estimator</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger">
+            <div class="hamburger" id="hamburger-menu">
                 <i class="fas fa-bars"></i>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container hero-content reveal">
-            <h1>Find Your Dream Property With <span>Confidence</span></h1>
-            <p>Srinivas Kookutla Real Estate brings over 20 years of local expertise to help you buy, sell, or rent
-                premium properties in Nizamabad and Hyderabad.</p>
-            <div class="hero-btns">
-                <a href="#properties" class="btn">View Properties</a>
-                <a href="#contact" class="btn btn-outline">Contact Us</a>
+    <header class="hero" id="home">
+        <!-- Structural cloud and grid backgrounds -->
+        <div class="hero-bg">
+            <div class="cloud-overlay"></div>
+            <div class="blueprint-grid"></div>
+        </div>
+        <div class="hero-diagonal"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-text reveal">
+                <div class="hero-tag">
+                    <i class="fas fa-drafting-compass"></i> Your Dream, Our Blue Print
+                </div>
+                <h1 class="hero-title">
+                    Crafting Premium <span>Architectural</span> & Civil Engineering Wonders
+                </h1>
+                <p class="hero-desc">
+                    Pranav Associates delivers high-end structural blueprints, custom modular interiors, civil construction management, and government-approved asset valuations in Nizamabad and Hyderabad (Kompally).
+                </p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn"><i class="fas fa-images"></i> View Portfolio</a>
+                    <a href="#estimator" class="btn btn-secondary"><i class="fas fa-calculator"></i> Valuation Estimator</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal">
+                <div class="hero-shapes">
+                    <div class="shape-card card-blueprint">
+                        <div class="blueprint-header">
+                            <h4>STRUCTURAL BLUEPRINT</h4>
+                            <i class="fas fa-pencil-ruler"></i>
+                        </div>
+                        <div class="blueprint-content">
+                            <!-- Architectural vector drawing -->
+                            <svg class="blueprint-vector" viewBox="0 0 100 100">
+                                <rect x="10" y="30" width="80" height="50" />
+                                <line x1="10" y1="30" x2="50" y2="10" />
+                                <line x1="50" y1="10" x2="90" y2="30" />
+                                <line x1="50" y1="10" x2="50" y2="80" />
+                                <rect x="25" y="45" width="15" height="15" />
+                                <rect x="60" y="45" width="15" height="15" />
+                                <rect x="42" y="60" width="16" height="20" />
+                            </svg>
+                        </div>
+                        <div class="blueprint-footer">
+                            <span>SCALE: 1:100</span>
+                            <span>HYDERABAD / NIZAMABAD</span>
+                        </div>
+                    </div>
+                    <div class="shape-card card-rendered">
+                        <div>
+                            <h4>COMPLETED FACADE</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Statistics Ribbon -->
+    <section class="stats-ribbon">
+        <div class="container stats-grid">
+            <div class="stat-item reveal">
+                <div class="stat-num" data-target="150">0</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item reveal">
+                <div class="stat-num" data-target="350">0</div>
+                <div class="stat-label">Valuations Completed</div>
+            </div>
+            <div class="stat-item reveal">
+                <div class="stat-num" data-target="12">0</div>
+                <div class="stat-label">Years of Combined Expertise</div>
+            </div>
+            <div class="stat-item reveal">
+                <div class="stat-num" data-target="2">0</div>
+                <div class="stat-label">Offices (Kompally & Nizamabad)</div>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" class="section about">
+    <section class="section about" id="about">
         <div class="container about-grid">
-            <div class="about-img reveal">
-                <img src="assets/srinivas-father-portrait.jpg"
-                    onerror="this.src='https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'"
-                    alt="Srinivas Kookutla - Real Estate Expert">
-                <div class="experience-badge">
-                    <span>20+</span>
-                    Years<br>Experience
+            <div class="about-visual reveal">
+                <div class="about-img-container">
+                    <img src="assets/pranav-portrait.png" alt="Pranav - Principal Architect & Valuer" class="about-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'">
+                    <div class="about-badge">
+                        <span>12+</span>
+                        <label>Years in<br>Industry</label>
+                    </div>
                 </div>
             </div>
             <div class="about-content reveal">
-                <h2 class="section-title" style="text-align: left;">About Srinivas Kookutla</h2>
-                <h3>Building Trust, Delivering Excellence</h3>
-                <p>Welcome to Srinivas Kookutla Real Estate. For over two decades, we have been the cornerstone of the
-                    local real estate market in Nizamabad and Hyderabad, Telangana.</p>
-                <p>We don't just sell properties; we build relationships. Whether you are a first-time homebuyer,
-                    looking to sell your property at the best market rate, or searching for a lucrative investment, our
-                    personalized approach ensures your real estate journey is seamless and successful.</p>
+                <span class="section-tag">MEET THE FOUNDER</span>
+                <h2 class="section-title">Leading the Future of <span>Architecture</span> & Valuation</h2>
+                <p>Welcome to Pranav Associates, led by our Principal Architect, Structural Engineer, and Approved Property Valuer. For over a decade, we have been delivering top-tier civil architectural works and modular interior spaces designed to inspire, alongside certified property valuation services.</p>
+                <p>We blend structural stability with creative interior design. Whether we are constructing modern properties, drafting structural blueprints, designing premium turnkey home interiors, or conducting precise government building evaluations for bank loans and legal compliance, we make sure that your dream gets the precise blueprint it deserves.</p>
+                
+                <div class="about-locations">
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="location-info">
+                            <h5>Hyderabad Hub</h5>
+                            <p>Kompally, Hyderabad, TS</p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="location-info">
+                            <h5>Nizamabad Hub</h5>
+                            <p>Dist. Headquarters, Nizamabad, TS</p>
+                        </div>
+                    </div>
+                </div>
 
-                <ul class="about-features">
-                    <li><i class="fas fa-check-circle"></i> Local Market Expertise</li>
-                    <li><i class="fas fa-check-circle"></i> Transparent Dealings</li>
-                    <li><i class="fas fa-check-circle"></i> Complete Legal Assistance</li>
-                    <li><i class="fas fa-check-circle"></i> Guaranteed Satisfaction</li>
-                </ul>
-                <a href="#contact" class="btn" style="margin-top: 2rem;">Consult Now</a>
+                <div class="specialties-tags">
+                    <span class="tag-spec">Architect</span>
+                    <span class="tag-spec">Civil Engineer</span>
+                    <span class="tag-spec">Interior Designer</span>
+                    <span class="tag-spec">Property Valuer</span>
+                    <span class="tag-spec">Structural Engineer</span>
+                </div>
+                
+                <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Book a Consultation</a>
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="section services">
+    <section class="section services" id="services">
         <div class="container">
-            <h2 class="section-title reveal">Our Services</h2>
+            <div class="section-header reveal">
+                <span class="section-tag">OUR SPECIALTIES</span>
+                <h2 class="section-title">End-to-End <span>Civil</span> & Interior Services</h2>
+                <p class="section-subtitle">We bridge architectural design, construction execution, modular interiors, and legal valuation under one roof.</p>
+            </div>
+            
             <div class="services-grid">
+                <!-- Card 1: Architecture -->
                 <div class="service-card reveal">
-                    <i class="fas fa-home"></i>
-                    <h4>Buying Properties</h4>
-                    <p>We help you find the perfect residential or commercial property that fits your budget and
-                        requirements perfectly.</p>
+                    <div class="service-icon-box">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h4>Architectural Design</h4>
+                    <p>Bespoke building layout drafting, elevations, and high-fidelity 3D walkthrough rendering. We turn concepts into permit-ready construction prints.</p>
+                    <ul class="service-features-list">
+                        <li><i class="fas fa-check"></i> 2D Layout & Floor Plans</li>
+                        <li><i class="fas fa-check"></i> 3D Front Elevations</li>
+                        <li><i class="fas fa-check"></i> Municipal Approval Blueprints</li>
+                    </ul>
                 </div>
-                <div class="service-card reveal" style="transition-delay: 0.1s;">
-                    <i class="fas fa-tags"></i>
-                    <h4>Selling Properties</h4>
-                    <p>Get the maximum return on your investment with our targeted marketing and vast network of active
-                        buyers.</p>
+
+                <!-- Card 2: Structural Engineering -->
+                <div class="service-card reveal">
+                    <div class="service-icon-box">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <h4>Structural Engineering</h4>
+                    <p>Precision stability drafting, beam-column scheduling, and foundation designing to guarantee safety, quality compliance, and longevity.</p>
+                    <ul class="service-features-list">
+                        <li><i class="fas fa-check"></i> Foundation & Slab Layouts</li>
+                        <li><i class="fas fa-check"></i> RCC Detailing & Schedules</li>
+                        <li><i class="fas fa-check"></i> Seismic-Resistant Designs</li>
+                    </ul>
                 </div>
-                <div class="service-card reveal" style="transition-delay: 0.2s;">
-                    <i class="fas fa-key"></i>
-                    <h4>Rental Services</h4>
-                    <p>We match reliable tenants with great properties, handling all the paperwork and negotiations for
-                        you.</p>
+
+                <!-- Card 3: Civil Construction -->
+                <div class="service-card reveal">
+                    <div class="service-icon-box">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h4>Civil Engineering & Works</h4>
+                    <p>Turnkey execution, site inspection, construction supervision, and project coordination. High-grade materials and structural execution.</p>
+                    <ul class="service-features-list">
+                        <li><i class="fas fa-check"></i> Turnkey General Contracting</li>
+                        <li><i class="fas fa-check"></i> Quality Control Audits</li>
+                        <li><i class="fas fa-check"></i> Project Cost Estimation</li>
+                    </ul>
                 </div>
-                <div class="service-card reveal" style="transition-delay: 0.3s;">
-                    <i class="fas fa-chart-line"></i>
-                    <h4>Investment Consulting</h4>
-                    <p>Strategic advice for real estate investors looking to maximize ROI in the growing Telangana
-                        market.</p>
+
+                <!-- Card 4: Interior Design -->
+                <div class="service-card reveal">
+                    <div class="service-icon-box">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h4>Turnkey Interior Design</h4>
+                    <p>Modern, modular, and custom interior fit-outs for bedrooms, modular kitchens, luxury wardrobes, ceilings, and architectural lighting solutions.</p>
+                    <ul class="service-features-list">
+                        <li><i class="fas fa-check"></i> Modular Kitchen Fit-outs</li>
+                        <li><i class="fas fa-check"></i> False Ceilings & Lighting</li>
+                        <li><i class="fas fa-check"></i> Wardrobe & Wood Panel Designs</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5: Valuation -->
+                <div class="service-card reveal">
+                    <div class="service-icon-box">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h4>Property Valuation</h4>
+                    <p>Government-approved certified evaluation for buildings and land assets. Required for bank loans, capital gains, visas, and legal audits.</p>
+                    <ul class="service-features-list">
+                        <li><i class="fas fa-check"></i> Bank Collateral Valuation</li>
+                        <li><i class="fas fa-check"></i> Visa & Wealth Statements</li>
+                        <li><i class="fas fa-check"></i> Structural Stability Certificates</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Featured Properties -->
-    <section id="properties" class="section properties">
+    <!-- Portfolio Section -->
+    <section class="section portfolio" id="portfolio">
         <div class="container">
-            <h2 class="section-title reveal">Featured Properties</h2>
-
-            <div class="properties-filter reveal">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="buy">For Sale</button>
-                <button class="filter-btn" data-filter="rent">For Rent</button>
+            <div class="section-header reveal">
+                <span class="section-tag">OUR WORKS</span>
+                <h2 class="section-title">Case Studies of <span>Excellence</span></h2>
+                <p class="section-subtitle">Explore a selection of our premium engineering, blueprint, interior, and valuation projects in Kompally and Nizamabad.</p>
             </div>
+            
+            <div class="portfolio-filters reveal">
+                <button class="port-filter-btn active" data-filter="all">All Projects</button>
+                <button class="port-filter-btn" data-filter="architecture">Architecture</button>
+                <button class="port-filter-btn" data-filter="structural">Structural</button>
+                <button class="port-filter-btn" data-filter="interior">Interiors</button>
+                <button class="port-filter-btn" data-filter="valuations">Valuations</button>
+            </div>
+            
+            <div class="portfolio-grid reveal" id="portfolio-grid">
+                <!-- JavaScript will populate items here -->
+            </div>
+        </div>
+    </section>
 
-            <div class="properties-grid">
-                <!-- Property 1 -->
-                <div class="property-card reveal" data-category="buy">
-                    <div class="property-img">
-                        <div class="property-badge">For Sale</div>
-                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Luxury Villa">
-                        <div class="property-price">₹ 2.5 Cr</div>
-                    </div>
-                    <div class="property-info">
-                        <h3 class="property-title">Modern Luxury Villa</h3>
-                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Jubilee Hills, Hyderabad</p>
-                        <div class="property-features">
-                            <span><i class="fas fa-bed"></i> 4 Beds</span>
-                            <span><i class="fas fa-bath"></i> 4 Baths</span>
-                            <span><i class="fas fa-vector-square"></i> 3500 sqft</span>
+    <!-- Case Study Modal -->
+    <div class="modal" id="case-study-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Dynamic Content Injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Blueprint-to-Render Comparison Section -->
+    <section class="section slider-section" id="slider">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">INTERACTIVE SHOWCASE</span>
+                <h2 class="section-title">From <span>Blueprint</span> to Render</h2>
+                <p class="section-subtitle">Slide back and forth to compare our structural drafting plans with the completed architectural 3D rendering.</p>
+            </div>
+            
+            <div class="slider-container reveal">
+                <div class="comparison-slider-wrapper" id="comparison-slider">
+                    <!-- Finished Render / Bottom Image -->
+                    <div class="comparison-img img-background"></div>
+                    
+                    <!-- Blueprint / Top Image (Width adjusted by JS) -->
+                    <div class="comparison-img img-foreground" id="foreground-img"></div>
+                    
+                    <!-- Slider Handle bar -->
+                    <div class="slider-handle" id="slider-handle">
+                        <div class="slider-handle-button">
+                            <i class="fas fa-arrows-alt-h"></i>
                         </div>
                     </div>
-                </div>
-
-                <!-- Property 2 -->
-                <div class="property-card reveal" data-category="rent" style="transition-delay: 0.1s;">
-                    <div class="property-img">
-                        <div class="property-badge">For Rent</div>
-                        <img src="https://urbanmilwaukee.com/wp-content/uploads/2020/10/element-apartments-1024x576.jpg"
-                            alt="Apartment">
-                        <div class="property-price">₹ 45,000 /mo</div>
-                    </div>
-                    <div class="property-info">
-                        <h3 class="property-title">Premium 3BHK Apartment</h3>
-                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Gachibowli, Hyderabad</p>
-                        <div class="property-features">
-                            <span><i class="fas fa-bed"></i> 3 Beds</span>
-                            <span><i class="fas fa-bath"></i> 3 Baths</span>
-                            <span><i class="fas fa-vector-square"></i> 1800 sqft</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Property 3 -->
-                <div class="property-card reveal" data-category="buy" style="transition-delay: 0.2s;">
-                    <div class="property-img">
-                        <div class="property-badge">For Sale</div>
-                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Independent House">
-                        <div class="property-price">₹ 1.2 Cr</div>
-                    </div>
-                    <div class="property-info">
-                        <h3 class="property-title">Independent Family House</h3>
-                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Pragathi Nagar, Nizamabad</p>
-                        <div class="property-features">
-                            <span><i class="fas fa-bed"></i> 4 Beds</span>
-                            <span><i class="fas fa-bath"></i> 3 Baths</span>
-                            <span><i class="fas fa-vector-square"></i> 2400 sqft</span>
-                        </div>
-                    </div>
+                    
+                    <!-- Labels -->
+                    <span class="slider-label slider-label-blueprint">Blueprint Layout</span>
+                    <span class="slider-label slider-label-render">Finished Facade</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section class="section why-us">
+    <!-- Property Valuation Calculator Section -->
+    <section class="section calculator" id="estimator">
         <div class="container">
-            <h2 class="section-title reveal">Why Choose Srinivas.RE?</h2>
-            <div class="features-grid">
-                <div class="feature-item reveal">
-                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
-                    <div class="feature-content">
-                        <h4>100% Secure Transactions</h4>
-                        <p>We ensure all properties are legally verified and transactions are completely secure.</p>
+            <div class="section-header reveal">
+                <span class="section-tag">DIGITAL TOOL</span>
+                <h2 class="section-title">Structure <span>Valuation</span> Calculator</h2>
+                <p class="section-subtitle">Get a preliminary depreciated replacement value range of your building structure before booking a certified valuation.</p>
+            </div>
+            
+            <div class="calc-grid">
+                <div class="calc-panel glass-panel reveal">
+                    <h3 class="calc-title">Estimation Parameters</h3>
+                    
+                    <!-- Plot Location -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <span>Select Property Location</span>
+                            <span class="calc-value-display" id="display-location">Hyderabad (Kompally)</span>
+                        </div>
+                        <div class="calc-select-row">
+                            <div class="calc-btn-option active" data-location="kompally">Kompally (Hyd)</div>
+                            <div class="calc-btn-option" data-location="nizamabad">Nizamabad</div>
+                            <div class="calc-btn-option" data-location="other">Other Area</div>
+                        </div>
+                    </div>
+
+                    <!-- Construction Class -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <span>Construction Quality / Class</span>
+                            <span class="calc-value-display" id="display-quality">Premium Finish</span>
+                        </div>
+                        <div class="calc-select-row">
+                            <div class="calc-btn-option active" data-quality="premium">Premium</div>
+                            <div class="calc-btn-option" data-quality="standard">Standard</div>
+                            <div class="calc-btn-option" data-quality="economy">Economy</div>
+                        </div>
+                    </div>
+
+                    <!-- Built-up Area -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <span>Total Built-up Area</span>
+                            <span class="calc-value-display"><span id="display-area">2500</span> sqft</span>
+                        </div>
+                        <input type="range" class="calc-input" id="input-area" min="500" max="10000" step="100" value="2500">
+                    </div>
+
+                    <!-- Land Area (in Sq Yards) -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <span>Plot Area (Land size)</span>
+                            <span class="calc-value-display"><span id="display-land">200</span> Sq. Yards</span>
+                        </div>
+                        <input type="range" class="calc-input" id="input-land" min="50" max="1000" step="10" value="200">
+                    </div>
+
+                    <!-- Age of Building -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <span>Building Age (Years)</span>
+                            <span class="calc-value-display"><span id="display-age">0</span> Years (New)</span>
+                        </div>
+                        <input type="range" class="calc-input" id="input-age" min="0" max="50" step="1" value="0">
                     </div>
                 </div>
-                <div class="feature-item reveal" style="transition-delay: 0.1s;">
-                    <div class="feature-icon"><i class="fas fa-handshake"></i></div>
-                    <div class="feature-content">
-                        <h4>Fair Market Valuations</h4>
-                        <p>Our deep market knowledge guarantees you get the right price, whether buying or selling.</p>
-                    </div>
-                </div>
-                <div class="feature-item reveal" style="transition-delay: 0.2s;">
-                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
-                    <div class="feature-content">
-                        <h4>Time-Saving Process</h4>
-                        <p>We handle the paperwork, negotiations, and background checks so you don't have to.</p>
-                    </div>
+                
+                <div class="calc-result-panel reveal">
+                    <span class="calc-result-title">Estimated Total Value Range</span>
+                    <div class="calc-result-amount" id="display-estimated-value">₹ 1.25 Cr</div>
+                    <div class="calc-result-range" id="display-estimated-range">Range: ₹ 1.15 Cr - ₹ 1.35 Cr</div>
+                    
+                    <p class="calc-result-note">
+                        *Note: This estimation is calculated based on the Depreciated Replacement Cost method for structure and localized market averages. Exact certified valuations require on-site inspection and legal documents review.
+                    </p>
+                    
+                    <a href="#contact" class="btn calc-result-btn" id="btn-inquiry-calc"><i class="fab fa-whatsapp"></i> Get Certified valuation Report</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
-    <section id="testimonials" class="section testimonials">
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
         <div class="container">
-            <h2 class="section-title reveal">What Our Clients Say</h2>
+            <div class="section-header reveal">
+                <span class="section-tag">TESTIMONIALS</span>
+                <h2 class="section-title">What Our <span>Clients</span> Say</h2>
+                <p class="section-subtitle">Read feedback from residential homeowners and commercial builders who trusted our planning, execution, and evaluations.</p>
+            </div>
+            
             <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
                 <div class="testimonial-card reveal">
-                    <p class="testimonial-text">"Srinivas garu made finding our dream home in Hyderabad a breeze. His
-                        knowledge of the local areas and market trends is unmatched. Highly recommended!"</p>
-                    <div class="client-info">
-                        <img src="https://ui-avatars.com/api/?name=Ramesh+Rao&background=0f172a&color=fff" alt="Client"
-                            class="client-img">
-                        <div class="client-details">
-                            <h4>Ramesh Rao</h4>
-                            <p>Home Buyer, Hyderabad</p>
-                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <div class="stars-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                        "Pranav Associates designed and executed the blueprints for our villa in Kompally. The integration of structural safety with modern modular interiors was perfect. Their structural drawings made municipality approval simple!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div class="author-info">
+                            <h5>Sandeep Reddy</h5>
+                            <p>Duplex Villa Owner, Kompally</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="testimonial-card reveal" style="transition-delay: 0.1s;">
-                    <p class="testimonial-text">"I was struggling to sell my property in Nizamabad for months. Within
-                        weeks of contacting Srinivas, we closed a deal above my expected price!"</p>
-                    <div class="client-info">
-                        <img src="https://ui-avatars.com/api/?name=Kavitha+Reddy&background=d4af37&color=fff"
-                            alt="Client" class="client-img">
-                        <div class="client-details">
-                            <h4>Kavitha Reddy</h4>
-                            <p>Property Seller, Nizamabad</p>
-                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                                    class="fas fa-star"></i><i class="fas fa-star"></i><i
-                                    class="fas fa-star-half-alt"></i></div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card reveal">
+                    <div class="stars-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                        "As a commercial developer in Nizamabad, we needed a certified valuer for project banking. Pranav gave us highly professional documentation in a very short timeline. His technical insight as an engineer is exceptional."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">GA</div>
+                        <div class="author-info">
+                            <h5>G. Anand Rao</h5>
+                            <p>Anand Construction, Nizamabad</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="testimonial-card reveal" style="transition-delay: 0.2s;">
-                    <p class="testimonial-text">"The most transparent real estate consultant I've worked with. He
-                        genuinely cares about his clients' investments. A true professional."</p>
-                    <div class="client-info">
-                        <img src="https://ui-avatars.com/api/?name=Venu+Gopal&background=0f172a&color=fff" alt="Client"
-                            class="client-img">
-                        <div class="client-details">
-                            <h4>Venu Gopal</h4>
-                            <p>Property Investor</p>
-                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
-                                    class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card reveal">
+                    <div class="stars-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-quote">
+                        "The modular interior work done at my apartment is incredible. They utilized space efficiently and selected color patterns matching contemporary styles. Absolutely premium feel!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">KP</div>
+                        <div class="author-info">
+                            <h5>Kiran Prasad</h5>
+                            <p>Apartment Owner, Hyderabad</p>
                         </div>
                     </div>
                 </div>
@@ -298,49 +482,120 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section contact">
+    <section class="section contact" id="contact">
         <div class="container">
-            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="section-header reveal">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">Start Your <span>Project</span> Today</h2>
+                <p class="section-subtitle">Let's build, design, or evaluate your property. Send us a message or get in touch through our direct hotlines.</p>
+            </div>
+            
             <div class="contact-container reveal">
-                <div class="contact-info">
-                    <h3>Contact Details</h3>
-                    <p>Ready to start your real estate journey? Reach out to us today for a free consultation.</p>
-
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p><strong>Office Location</strong> Nizamabad / Hyderabad<br>Telangana, India</p>
+                <div class="contact-sidebar">
+                    <div>
+                        <h3>Contact Info</h3>
+                        <p>Have questions about structural stability, turnkey interiors, or property valuation? Reach out today.</p>
                     </div>
+                    
+                    <div class="contact-details-list">
+                        <!-- Phone -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <h5>Call / WhatsApp</h5>
+                                <p><a href="tel:+918309737074">+91 83097 37074</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <h5>Email Address</h5>
+                                <p><a href="mailto:pranavassociates02@gmail.com">pranavassociates02@gmail.com</a></p>
+                            </div>
+                        </div>
 
-                    <div class="info-item">
-                        <i class="fas fa-phone-alt"></i>
-                        <p><strong>Phone & WhatsApp</strong> +91 9848406691</p>
+                        <!-- Instagram -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <h5>Instagram</h5>
+                                <p><a href="https://www.instagram.com/pranav__associates/" target="_blank" rel="noopener noreferrer">@pranav__associates</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Offices -->
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <div class="contact-detail-content">
+                                <h5>Offices</h5>
+                                <p>Hyderabad (Kompally) & Nizamabad</p>
+                            </div>
+                        </div>
                     </div>
-
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <p><strong>Email Address</strong> kookutlasrinivas@gmail.com</p>
+                    
+                    <div class="contact-socials">
+                        <a href="https://www.instagram.com/pranav__associates/" target="_blank" rel="noopener noreferrer" class="social-circle"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918309737074" target="_blank" rel="noopener noreferrer" class="social-circle"><i class="fab fa-whatsapp"></i></a>
+                        <a href="tel:+918309737074" class="social-circle"><i class="fas fa-phone-alt"></i></a>
                     </div>
                 </div>
+                
+                <div class="contact-form-panel">
+                    <form id="project-contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Full Name</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="e.g., Sandeep Reddy" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">Your Phone Number</label>
+                                <input type="tel" id="form-phone" class="form-control" placeholder="e.g., +91 99999 99999" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" class="form-control" placeholder="e.g., sandeep@gmail.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-service">Required Service</label>
+                            <select id="form-service" class="form-control" required>
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="architectural_design">Architectural Blueprint & Elevation</option>
+                                <option value="structural_engineering">Structural Design Drafting</option>
+                                <option value="civil_construction">Civil Construction Execution</option>
+                                <option value="interior_design">Turnkey Modular Interior Fit-out</option>
+                                <option value="property_valuation">Approved Building Valuation Report</option>
+                            </select>
+                        </div>
 
-                <div class="contact-form">
-                    <h3>Send a Message</h3>
-                    <form action="#" method="POST">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <input type="text" placeholder="Your Name" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="tel" placeholder="Your Phone Number" required>
-                            </div>
-                        </div>
                         <div class="form-group">
-                            <input type="email" placeholder="Your Email Address" required>
+                            <label for="form-location">Project Location</label>
+                            <select id="form-location" class="form-control" required>
+                                <option value="" disabled selected>Select Location</option>
+                                <option value="kompally">Hyderabad (Kompally)</option>
+                                <option value="nizamabad">Nizamabad</option>
+                                <option value="other">Other Area</option>
+                            </select>
                         </div>
+                        
                         <div class="form-group">
-                            <textarea placeholder="Tell us what you are looking for..." required></textarea>
+                            <label for="form-message">Describe Your Project / Inquiry Details</label>
+                            <textarea id="form-message" class="form-control" placeholder="Tell us about the property, area, requirements..." required></textarea>
                         </div>
-                        <button type="submit" class="btn">Send Inquiry <i class="fas fa-paper-plane"
-                                style="margin-left: 8px;"></i></button>
+                        
+                        <button type="submit" class="btn btn-dark"><i class="fas fa-paper-plane"></i> Send Project Inquiry</button>
                     </form>
                 </div>
             </div>
@@ -350,60 +605,71 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <div class="footer-logo" style="display: flex; align-items: center;">
-                        <img src="assets/srinivas-trademark-logo.png" alt="Logo Left"
-                            style="display:inline; width: 40px; height: 40px; border-radius: 50%; vertical-align: middle; margin-right: 10px;"
-                            onerror="this.src='https://ui-avatars.com/api/?name=SK&background=d4af37&color=fff&size=128'">
-                        Srinivas<span>.RE</span>
-                        <img src="assets/srinivas-trademark-logo.png" alt="Logo Right"
-                            style="display:inline; width: 40px; height: 40px; border-radius: 50%; vertical-align: middle; margin-left: 10px;"
-                            onerror="this.src='https://ui-avatars.com/api/?name=SK&background=d4af37&color=fff&size=128'">
+            <div class="footer-top">
+                <div>
+                    <div class="footer-info-brand">
+                        <a href="#home" class="logo-wrapper" style="color: white;">
+                            <svg viewBox="0 0 100 100" class="svg-logo" width="35" height="35" style="color: var(--accent);">
+                                <path d="M 50,15 L 25,30 L 25,75 L 50,75" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M 50,15 L 75,30" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M 50,30 L 50,90" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M 50,42 L 67,42 C 73,42 75,44 75,50 L 75,57 C 75,63 73,65 67,65 L 50,65" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div class="logo-text">
+                                <span class="logo-brand" style="color: white; font-size: 1.1rem;">Pranav Associates</span>
+                            </div>
+                        </a>
                     </div>
-                    <p>Constructing Foundations, Building Futures. Your trusted real estate partner in Telangana for
-                        over 20 years.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
+                    <p class="footer-desc">
+                        Engineering premium solutions, creating modular spaces, and delivering certified structural and land valuations in Hyderabad and Nizamabad.
+                    </p>
                 </div>
-
+                
                 <div class="footer-col">
                     <h4>Quick Links</h4>
                     <ul class="footer-links">
                         <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#services">Our Services</a></li>
-                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#about">About Founder</a></li>
+                        <li><a href="#services">Our Specialties</a></li>
+                        <li><a href="#portfolio">Project Gallery</a></li>
+                        <li><a href="#estimator">Valuation Calculator</a></li>
                     </ul>
                 </div>
-
+                
                 <div class="footer-col">
-                    <h4>Services</h4>
+                    <h4>Our Services</h4>
                     <ul class="footer-links">
-                        <li><a href="#">Buy Property</a></li>
-                        <li><a href="#">Sell Property</a></li>
-                        <li><a href="#">Rent Property</a></li>
-                        <li><a href="#">Investment Advice</a></li>
+                        <li><a href="#services">Architectural Plans</a></li>
+                        <li><a href="#services">Structural Layouts</a></li>
+                        <li><a href="#services">Turnkey Construction</a></li>
+                        <li><a href="#services">Modular Interior Fit-outs</a></li>
+                        <li><a href="#services">Approved Valuations</a></li>
                     </ul>
                 </div>
-
+                
                 <div class="footer-col">
-                    <h4>Contact Us</h4>
-                    <ul class="footer-links" style="color: #cbd5e1;">
-                        <li><i class="fas fa-phone-alt" style="color: var(--accent); margin-right: 10px;"></i> +91
-                            9848406691</li>
-                        <li><i class="fas fa-envelope" style="color: var(--accent); margin-right: 10px;"></i>
-                            kookutlasrinivas<br>@gmail.com</li>
-                    </ul>
+                    <h4>Get In Touch</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 83097 37074</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>pranavassociates02@gmail.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-instagram"></i>
+                        <span>@pranav__associates</span>
+                    </div>
                 </div>
             </div>
-
+            
             <div class="footer-bottom">
-                <p>&copy; 2026 Srinivas Kookutla Real Estate. All rights reserved.</p>
+                <p>&copy; 2026 Pranav Associates. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -411,18 +677,16 @@
     <!-- Floating Action Buttons -->
     <div class="fab-container">
         <!-- Call Button -->
-        <a href="tel:+919848406691" class="fab fab-call" title="Call Now">
+        <a href="tel:+918309737074" class="fab-btn fab-btn-call" title="Call Now">
             <i class="fas fa-phone-alt"></i>
         </a>
         <!-- WhatsApp Button -->
-        <a href="https://wa.me/919848406691?text=Hello%20Srinivas,%20I%20am%20interested%20in%20your%20real%20estate%20services."
-            target="_blank" rel="noopener noreferrer" class="fab fab-whatsapp" title="WhatsApp Us">
+        <a href="https://wa.me/918309737074?text=Hello%20Pranav%20Associates,%20I%20am%20interested%20in%20your%20design%20/%20valuation%20services." target="_blank" rel="noopener noreferrer" class="fab-btn fab-btn-whatsapp" title="WhatsApp Us">
             <i class="fab fa-whatsapp"></i>
         </a>
     </div>
 
-    <!-- Custom Script -->
+    <!-- Custom Interactivity Scripts -->
     <script src="script.js"></script>
 </body>
-
 </html>
